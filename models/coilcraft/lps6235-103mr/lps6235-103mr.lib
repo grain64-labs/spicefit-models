@@ -1,0 +1,147 @@
+* Spicefit model SF_LPS6235_103MR, version 1, fitted 2026-12-19
+* Part: Coilcraft LPS6235-103MR (power inductor, L vs DC current)
+* Datasheet: Coilcraft LPS6235, Document 587-1 (revised 09/27/22) and 587-2 (lps6235.pdf, coilcraft.com)
+* Datasheet link: https://www.coilcraft.com/getmedia/6d1d784f-2f6f-4f07-8e50-5f62900ff819/lps6235.pdf
+* Model page: https://grain64.com/spicefit/models/coilcraft/lps6235-103mr
+* Fitted to the datasheet's typical L-vs-current curve. Typical case, not worst case or corners; not a measurement of the part.
+* Validity: Valid from 0 to 2.67 A, the end of the drawn curve, tested by interpolation between drawn points. The drawn curve starts at 0.01 A, the left edge of the datasheet's log axis, where it is flat; 98 points cover 0.01 to 2.37 A (the 10 % drop). No claim past 2.67 A.
+* Not modelled: core loss and frequency dependence. L is the small-signal value at the DC current through the part, measured at 100 kHz.
+* Max error vs our digitised points (|model - point| / point): fitted 1.57 %, held-out 1.60 %.
+* error fit 1.57
+* error holdout 1.60
+* Digitised points: read by Spicefit from the vector paths of the datasheet figure, not copied from any maker table.
+* Roles: "fit" points were used in the fit; "holdout" points were not.
+* point <role> <current A> <L henry>
+* point fit 0.010005 0.0000094550
+* point holdout 0.010661 0.0000094576
+* point fit 0.011360 0.0000094602
+* point holdout 0.012104 0.0000094628
+* point fit 0.012898 0.0000094655
+* point holdout 0.013743 0.0000094681
+* point fit 0.014644 0.0000094707
+* point holdout 0.015604 0.0000094733
+* point fit 0.016627 0.0000094760
+* point holdout 0.017717 0.0000094786
+* point fit 0.018878 0.0000094812
+* point holdout 0.020116 0.0000094838
+* point fit 0.021434 0.0000094865
+* point holdout 0.022839 0.0000094891
+* point fit 0.024337 0.0000094917
+* point holdout 0.025932 0.0000094944
+* point fit 0.027632 0.0000094970
+* point holdout 0.029443 0.0000094996
+* point fit 0.031373 0.0000095023
+* point holdout 0.033430 0.0000095049
+* point fit 0.035621 0.0000095075
+* point holdout 0.037956 0.0000095102
+* point fit 0.040444 0.0000095128
+* point holdout 0.043095 0.0000095155
+* point fit 0.045920 0.0000095181
+* point holdout 0.048931 0.0000095207
+* point fit 0.052138 0.0000095234
+* point holdout 0.055556 0.0000095260
+* point fit 0.059198 0.0000095287
+* point holdout 0.063078 0.0000095313
+* point fit 0.067213 0.0000095340
+* point holdout 0.071619 0.0000095366
+* point fit 0.076314 0.0000095392
+* point holdout 0.081316 0.0000095419
+* point fit 0.086646 0.0000095445
+* point holdout 0.092326 0.0000095472
+* point fit 0.098378 0.0000095498
+* point holdout 0.10483 0.0000095525
+* point fit 0.11170 0.0000095551
+* point holdout 0.11902 0.0000095578
+* point fit 0.12682 0.0000095604
+* point holdout 0.13514 0.0000095631
+* point fit 0.14400 0.0000095657
+* point holdout 0.15343 0.0000095684
+* point fit 0.16349 0.0000095710
+* point holdout 0.17421 0.0000095737
+* point fit 0.18563 0.0000095763
+* point holdout 0.19780 0.0000095790
+* point fit 0.21076 0.0000095817
+* point holdout 0.22458 0.0000095843
+* point fit 0.23930 0.0000095870
+* point holdout 0.25499 0.0000095896
+* point fit 0.27170 0.0000095923
+* point holdout 0.28951 0.0000095950
+* point fit 0.30849 0.0000095976
+* point holdout 0.32871 0.0000096003
+* point fit 0.35026 0.0000096029
+* point holdout 0.37322 0.0000096056
+* point fit 0.39768 0.0000096083
+* point holdout 0.42375 0.0000096109
+* point fit 0.45153 0.0000096136
+* point holdout 0.48113 0.0000096163
+* point fit 0.51267 0.0000096189
+* point holdout 0.54627 0.0000096216
+* point fit 0.58208 0.0000096243
+* point holdout 0.62024 0.0000096269
+* point fit 0.66090 0.0000096296
+* point holdout 0.70422 0.0000096323
+* point fit 0.75038 0.0000096349
+* point holdout 0.79957 0.0000096376
+* point fit 0.85198 0.0000096403
+* point holdout 0.90783 0.0000096430
+* point fit 0.96734 0.0000096456
+* point holdout 1.0308 0.0000096483
+* point fit 1.0983 0.0000096510
+* point holdout 1.1702 0.0000096537
+* point fit 1.2425 0.0000096559
+* point holdout 1.3148 0.0000096569
+* point fit 1.3867 0.0000096561
+* point holdout 1.4580 0.0000096526
+* point fit 1.5281 0.0000096460
+* point holdout 1.5970 0.0000096354
+* point fit 1.6642 0.0000096202
+* point holdout 1.7295 0.0000095998
+* point fit 1.7927 0.0000095735
+* point holdout 1.8535 0.0000095407
+* point fit 1.9117 0.0000095008
+* point holdout 1.9673 0.0000094532
+* point fit 2.0201 0.0000093973
+* point holdout 2.0699 0.0000093327
+* point fit 2.1169 0.0000092589
+* point holdout 2.1609 0.0000091755
+* point fit 2.2019 0.0000090820
+* point holdout 2.2401 0.0000089782
+* point fit 2.2754 0.0000088639
+* point holdout 2.3080 0.0000087388
+* point fit 2.3380 0.0000086028
+* point holdout 2.3656 0.0000084559
+* point fit 2.3909 0.0000082982
+* point holdout 2.4141 0.0000081297
+* point fit 2.4354 0.0000079508
+* point holdout 2.4550 0.0000077616
+* point fit 2.4732 0.0000075627
+* point holdout 2.4901 0.0000073544
+* point fit 2.5061 0.0000071372
+* point holdout 2.5213 0.0000069120
+* point fit 2.5362 0.0000066793
+* point holdout 2.5508 0.0000064400
+* point fit 2.5655 0.0000061949
+* point holdout 2.5807 0.0000059450
+* point fit 2.5964 0.0000056911
+* point holdout 2.6132 0.0000054343
+* point fit 2.6313 0.0000051757
+* point holdout 2.6509 0.0000049162
+* point fit 2.6725 0.0000046569
+*
+* Family: power inductor, saturation
+* Typical-case model from published curves; not a worst-case or corner model.
+* Parameter T: part temperature in degC (default 25). T scales the copper DCR only (+0.393 %/degC from 25 degC). It does not change L or saturation: the datasheet curve is at 25 degC only.
+* DCR: 0.1 ohm at 25 degC (the datasheet max, it gives no typ).
+* Syntax: ngspice and LTspice.
+.subckt SF_LPS6235_103MR 1 2 params: T=25
+.param SFdT={T-25}
+.param SFL0={0.000009554713}
+.param SFIS={2.680155}
+.param SFK=17.07651 SFQ=1.096117
+.param SFR={0.1000000*(1+0.00393*SFdT)}
+Vsf 1 sfm 0
+F1 0 sfy Vsf 1
+Lsf sfy 0 1
+Bl sfm sfr V=SFL0*pwr(1+pwr(abs(I(Vsf))/SFIS,SFK),-SFQ)*V(sfy)
+Rdcr sfr 2 {SFR}
+.ends SF_LPS6235_103MR

@@ -1,0 +1,129 @@
+* Spicefit model SF_LPS4414_333MR, version 1, fitted 2026-12-19
+* Part: Coilcraft LPS4414-333MR (power inductor, L vs DC current)
+* Datasheet: Coilcraft LPS4414, Document 548-1 and 548-2 (revised 11/29/21) (lps4414.pdf, coilcraft.com)
+* Datasheet link: https://www.coilcraft.com/getmedia/fa8805ca-b278-4819-915a-b5cf632f0239/lps4414.pdf
+* Model page: https://grain64.com/spicefit/models/coilcraft/lps4414-333mr
+* Fitted to the datasheet's typical L-vs-current curve. Typical case, not worst case or corners; not a measurement of the part.
+* Validity: Valid from 0 to 0.577 A, the end of the drawn curve, tested by interpolation between drawn points. The drawn curve starts at 0.01 A, the left edge of the datasheet's log axis, where it is flat; 71 points cover 0.01 to 0.468 A (the 10 % drop). No claim past 0.577 A.
+* Not modelled: core loss and frequency dependence. L is the small-signal value at the DC current through the part, measured at 100 kHz.
+* Max error vs our digitised points (|model - point| / point): fitted 1.61 %, held-out 1.26 %.
+* error fit 1.61
+* error holdout 1.26
+* Digitised points: read by Spicefit from the vector paths of the datasheet figure, not copied from any maker table.
+* Roles: "fit" points were used in the fit; "holdout" points were not.
+* point <role> <current A> <L henry>
+* point fit 0.010008 0.000034331
+* point holdout 0.010665 0.000034323
+* point fit 0.011365 0.000034314
+* point holdout 0.012112 0.000034306
+* point fit 0.012907 0.000034297
+* point holdout 0.013755 0.000034288
+* point fit 0.014659 0.000034280
+* point holdout 0.015621 0.000034271
+* point fit 0.016648 0.000034263
+* point holdout 0.017741 0.000034254
+* point fit 0.018906 0.000034246
+* point holdout 0.020148 0.000034237
+* point fit 0.021471 0.000034228
+* point holdout 0.022882 0.000034220
+* point fit 0.024385 0.000034211
+* point holdout 0.025986 0.000034203
+* point fit 0.027693 0.000034194
+* point holdout 0.029512 0.000034186
+* point fit 0.031450 0.000034177
+* point holdout 0.033516 0.000034168
+* point fit 0.035717 0.000034160
+* point holdout 0.038063 0.000034151
+* point fit 0.040563 0.000034143
+* point holdout 0.043228 0.000034134
+* point fit 0.046067 0.000034126
+* point holdout 0.049093 0.000034117
+* point fit 0.052317 0.000034109
+* point holdout 0.055753 0.000034100
+* point fit 0.059415 0.000034092
+* point holdout 0.063318 0.000034083
+* point fit 0.067477 0.000034074
+* point holdout 0.071909 0.000034066
+* point fit 0.076632 0.000034057
+* point holdout 0.081665 0.000034049
+* point fit 0.087029 0.000034040
+* point holdout 0.092745 0.000034032
+* point fit 0.098837 0.000034023
+* point holdout 0.10533 0.000034015
+* point fit 0.11225 0.000034006
+* point holdout 0.11962 0.000033998
+* point fit 0.12748 0.000033989
+* point holdout 0.13585 0.000033981
+* point fit 0.14477 0.000033972
+* point holdout 0.15428 0.000033964
+* point fit 0.16441 0.000033955
+* point holdout 0.17521 0.000033946
+* point fit 0.18672 0.000033938
+* point holdout 0.19898 0.000033929
+* point fit 0.21205 0.000033921
+* point holdout 0.22598 0.000033912
+* point fit 0.24083 0.000033904
+* point holdout 0.25664 0.000033896
+* point fit 0.27350 0.000033887
+* point holdout 0.29146 0.000033879
+* point fit 0.31061 0.000033870
+* point holdout 0.33101 0.000033862
+* point fit 0.35275 0.000033853
+* point holdout 0.36302 0.000033834
+* point fit 0.37303 0.000033783
+* point holdout 0.38276 0.000033702
+* point fit 0.39219 0.000033590
+* point holdout 0.40131 0.000033448
+* point fit 0.41011 0.000033276
+* point holdout 0.41857 0.000033075
+* point fit 0.42671 0.000032844
+* point holdout 0.43451 0.000032585
+* point fit 0.44197 0.000032299
+* point holdout 0.44909 0.000031985
+* point fit 0.45588 0.000031645
+* point holdout 0.46234 0.000031280
+* point fit 0.46848 0.000030891
+* point holdout 0.47431 0.000030478
+* point fit 0.47984 0.000030043
+* point holdout 0.48509 0.000029587
+* point fit 0.49007 0.000029110
+* point holdout 0.49480 0.000028615
+* point fit 0.49930 0.000028102
+* point holdout 0.50357 0.000027573
+* point fit 0.50766 0.000027028
+* point holdout 0.51157 0.000026470
+* point fit 0.51533 0.000025899
+* point holdout 0.51897 0.000025317
+* point fit 0.52250 0.000024724
+* point holdout 0.52595 0.000024124
+* point fit 0.52936 0.000023515
+* point holdout 0.53274 0.000022901
+* point fit 0.53612 0.000022282
+* point holdout 0.53954 0.000021659
+* point fit 0.54301 0.000021034
+* point holdout 0.54658 0.000020407
+* point fit 0.55027 0.000019781
+* point holdout 0.55411 0.000019156
+* point fit 0.55813 0.000018534
+* point holdout 0.56238 0.000017914
+* point fit 0.56687 0.000017299
+* point holdout 0.57165 0.000016690
+* point fit 0.57676 0.000016087
+*
+* Family: power inductor, saturation
+* Typical-case model from published curves; not a worst-case or corner model.
+* Parameter T: part temperature in degC (default 25). T scales the copper DCR only (+0.393 %/degC from 25 degC). It does not change L or saturation: the datasheet curve is at 25 degC only.
+* DCR: 0.715 ohm at 25 degC (the datasheet max, it gives no typ).
+* Syntax: ngspice and LTspice.
+.subckt SF_LPS4414_333MR 1 2 params: T=25
+.param SFdT={T-25}
+.param SFL0={0.00003406215}
+.param SFIS={0.5265707}
+.param SFK=13.71901 SFQ=0.5105690
+.param SFR={0.7150000*(1+0.00393*SFdT)}
+Vsf 1 sfm 0
+F1 0 sfy Vsf 1
+Lsf sfy 0 1
+Bl sfm sfr V=SFL0*pwr(1+pwr(abs(I(Vsf))/SFIS,SFK),-SFQ)*V(sfy)
+Rdcr sfr 2 {SFR}
+.ends SF_LPS4414_333MR

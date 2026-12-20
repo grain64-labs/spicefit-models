@@ -1,0 +1,73 @@
+* Spicefit model SF_XAL4030_472ME, version 3, fitted 2026-12-19
+* Part: Coilcraft XAL4030-472ME (power inductor, L vs DC current)
+* Datasheet: Coilcraft XAL40xx, Document 806-1/806-2, revised 02/25/26 (xal4000.pdf from the XAL4030 product page on coilcraft.com)
+* Datasheet link: https://www.coilcraft.com/getmedia/6adcb47d-8b55-416c-976e-1e22e0d2848c/xal4000.pdf
+* Model page: https://grain64.com/spicefit/models/coilcraft/xal4030-472me
+* Fitted to the datasheet's typical L-vs-current curve. Typical case, not worst case or corners; not a measurement of the part.
+* Validity: Valid from 0 to 5.61 A, the end of the drawn curve, tested by interpolation between drawn points. 14 points cover 0 to 2.04 A (the 10 % drop). No claim past 5.61 A.
+* Not modelled: core loss and frequency dependence. L is the small-signal value at the DC current through the part, measured at 100 kHz.
+* Max error vs our digitised points (|model - point| / point): fitted 0.45 %, held-out 0.29 %.
+* error fit 0.45
+* error holdout 0.29
+* Digitised points: read by Spicefit from the vector paths of the datasheet figure, not copied from any maker table.
+* Roles: "fit" points were used in the fit; "holdout" points were not.
+* point <role> <current A> <L henry>
+* point fit 0.0000 0.0000047053
+* point holdout 0.17454 0.0000046756
+* point fit 0.34563 0.0000046446
+* point holdout 0.51336 0.0000046122
+* point fit 0.67787 0.0000045786
+* point holdout 0.83929 0.0000045438
+* point fit 0.99777 0.0000045079
+* point holdout 1.1534 0.0000044709
+* point fit 1.3064 0.0000044329
+* point holdout 1.4569 0.0000043939
+* point fit 1.6050 0.0000043540
+* point holdout 1.7508 0.0000043132
+* point fit 1.8944 0.0000042716
+* point holdout 2.0361 0.0000042292
+* point fit 2.1759 0.0000041861
+* point holdout 2.3140 0.0000041424
+* point fit 2.4506 0.0000040981
+* point holdout 2.5856 0.0000040532
+* point fit 2.7194 0.0000040079
+* point holdout 2.8520 0.0000039621
+* point fit 2.9836 0.0000039159
+* point holdout 3.1142 0.0000038694
+* point fit 3.2441 0.0000038226
+* point holdout 3.3734 0.0000037756
+* point fit 3.5021 0.0000037284
+* point holdout 3.6306 0.0000036811
+* point fit 3.7588 0.0000036338
+* point holdout 3.8869 0.0000035864
+* point fit 4.0151 0.0000035391
+* point holdout 4.1434 0.0000034918
+* point fit 4.2721 0.0000034448
+* point holdout 4.4013 0.0000033979
+* point fit 4.5310 0.0000033513
+* point holdout 4.6615 0.0000033050
+* point fit 4.7929 0.0000032590
+* point holdout 4.9253 0.0000032135
+* point fit 5.0588 0.0000031685
+* point holdout 5.1936 0.0000031240
+* point fit 5.3298 0.0000030800
+* point holdout 5.4676 0.0000030367
+* point fit 5.6070 0.0000029941
+*
+* Family: power inductor, saturation
+* Typical-case model from published curves; not a worst-case or corner model.
+* Parameter T: part temperature in degC (default 25). T scales the copper DCR only (+0.393 %/degC from 25 degC). It does not change L or saturation: the datasheet curve is at 25 degC only.
+* DCR: 0.0401 ohm at 25 degC (the datasheet typ).
+* Syntax: ngspice and LTspice.
+.subckt SF_XAL4030_472ME 1 2 params: T=25
+.param SFdT={T-25}
+.param SFL0={0.000004684203}
+.param SFIS={22.99734}
+.param SFK=1.500620 SFQ=3.970654
+.param SFR={0.04010000*(1+0.00393*SFdT)}
+Vsf 1 sfm 0
+F1 0 sfy Vsf 1
+Lsf sfy 0 1
+Bl sfm sfr V=SFL0*pwr(1+pwr(abs(I(Vsf))/SFIS,SFK),-SFQ)*V(sfy)
+Rdcr sfr 2 {SFR}
+.ends SF_XAL4030_472ME

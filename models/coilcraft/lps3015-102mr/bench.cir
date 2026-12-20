@@ -1,0 +1,351 @@
+* Spicefit bench: L at every digitised point, native ngspice. Run from this directory: ngspice -b bench.cir
+.include lps3015-102mr.lib
+I0 0 n0 DC 0.010008 AC 1
+X0 n0 0 SF_LPS3015_102MR
+I1 0 n1 DC 0.010667 AC 1
+X1 n1 0 SF_LPS3015_102MR
+I2 0 n2 DC 0.011370 AC 1
+X2 n2 0 SF_LPS3015_102MR
+I3 0 n3 DC 0.012118 AC 1
+X3 n3 0 SF_LPS3015_102MR
+I4 0 n4 DC 0.012916 AC 1
+X4 n4 0 SF_LPS3015_102MR
+I5 0 n5 DC 0.013767 AC 1
+X5 n5 0 SF_LPS3015_102MR
+I6 0 n6 DC 0.014673 AC 1
+X6 n6 0 SF_LPS3015_102MR
+I7 0 n7 DC 0.015640 AC 1
+X7 n7 0 SF_LPS3015_102MR
+I8 0 n8 DC 0.016669 AC 1
+X8 n8 0 SF_LPS3015_102MR
+I9 0 n9 DC 0.017767 AC 1
+X9 n9 0 SF_LPS3015_102MR
+I10 0 n10 DC 0.018937 AC 1
+X10 n10 0 SF_LPS3015_102MR
+I11 0 n11 DC 0.020184 AC 1
+X11 n11 0 SF_LPS3015_102MR
+I12 0 n12 DC 0.021513 AC 1
+X12 n12 0 SF_LPS3015_102MR
+I13 0 n13 DC 0.022929 AC 1
+X13 n13 0 SF_LPS3015_102MR
+I14 0 n14 DC 0.024439 AC 1
+X14 n14 0 SF_LPS3015_102MR
+I15 0 n15 DC 0.026048 AC 1
+X15 n15 0 SF_LPS3015_102MR
+I16 0 n16 DC 0.027763 AC 1
+X16 n16 0 SF_LPS3015_102MR
+I17 0 n17 DC 0.029592 AC 1
+X17 n17 0 SF_LPS3015_102MR
+I18 0 n18 DC 0.031540 AC 1
+X18 n18 0 SF_LPS3015_102MR
+I19 0 n19 DC 0.033617 AC 1
+X19 n19 0 SF_LPS3015_102MR
+I20 0 n20 DC 0.035830 AC 1
+X20 n20 0 SF_LPS3015_102MR
+I21 0 n21 DC 0.038190 AC 1
+X21 n21 0 SF_LPS3015_102MR
+I22 0 n22 DC 0.040704 AC 1
+X22 n22 0 SF_LPS3015_102MR
+I23 0 n23 DC 0.043384 AC 1
+X23 n23 0 SF_LPS3015_102MR
+I24 0 n24 DC 0.046241 AC 1
+X24 n24 0 SF_LPS3015_102MR
+I25 0 n25 DC 0.049286 AC 1
+X25 n25 0 SF_LPS3015_102MR
+I26 0 n26 DC 0.052531 AC 1
+X26 n26 0 SF_LPS3015_102MR
+I27 0 n27 DC 0.055990 AC 1
+X27 n27 0 SF_LPS3015_102MR
+I28 0 n28 DC 0.059677 AC 1
+X28 n28 0 SF_LPS3015_102MR
+I29 0 n29 DC 0.063606 AC 1
+X29 n29 0 SF_LPS3015_102MR
+I30 0 n30 DC 0.067795 AC 1
+X30 n30 0 SF_LPS3015_102MR
+I31 0 n31 DC 0.072259 AC 1
+X31 n31 0 SF_LPS3015_102MR
+I32 0 n32 DC 0.077016 AC 1
+X32 n32 0 SF_LPS3015_102MR
+I33 0 n33 DC 0.082088 AC 1
+X33 n33 0 SF_LPS3015_102MR
+I34 0 n34 DC 0.087493 AC 1
+X34 n34 0 SF_LPS3015_102MR
+I35 0 n35 DC 0.093254 AC 1
+X35 n35 0 SF_LPS3015_102MR
+I36 0 n36 DC 0.099394 AC 1
+X36 n36 0 SF_LPS3015_102MR
+I37 0 n37 DC 0.10594 AC 1
+X37 n37 0 SF_LPS3015_102MR
+I38 0 n38 DC 0.11292 AC 1
+X38 n38 0 SF_LPS3015_102MR
+I39 0 n39 DC 0.12035 AC 1
+X39 n39 0 SF_LPS3015_102MR
+I40 0 n40 DC 0.12827 AC 1
+X40 n40 0 SF_LPS3015_102MR
+I41 0 n41 DC 0.13672 AC 1
+X41 n41 0 SF_LPS3015_102MR
+I42 0 n42 DC 0.14572 AC 1
+X42 n42 0 SF_LPS3015_102MR
+I43 0 n43 DC 0.15532 AC 1
+X43 n43 0 SF_LPS3015_102MR
+I44 0 n44 DC 0.16554 AC 1
+X44 n44 0 SF_LPS3015_102MR
+I45 0 n45 DC 0.17645 AC 1
+X45 n45 0 SF_LPS3015_102MR
+I46 0 n46 DC 0.18806 AC 1
+X46 n46 0 SF_LPS3015_102MR
+I47 0 n47 DC 0.20045 AC 1
+X47 n47 0 SF_LPS3015_102MR
+I48 0 n48 DC 0.21365 AC 1
+X48 n48 0 SF_LPS3015_102MR
+I49 0 n49 DC 0.22771 AC 1
+X49 n49 0 SF_LPS3015_102MR
+I50 0 n50 DC 0.24271 AC 1
+X50 n50 0 SF_LPS3015_102MR
+I51 0 n51 DC 0.25869 AC 1
+X51 n51 0 SF_LPS3015_102MR
+I52 0 n52 DC 0.27572 AC 1
+X52 n52 0 SF_LPS3015_102MR
+I53 0 n53 DC 0.29388 AC 1
+X53 n53 0 SF_LPS3015_102MR
+I54 0 n54 DC 0.31323 AC 1
+X54 n54 0 SF_LPS3015_102MR
+I55 0 n55 DC 0.33385 AC 1
+X55 n55 0 SF_LPS3015_102MR
+I56 0 n56 DC 0.35584 AC 1
+X56 n56 0 SF_LPS3015_102MR
+I57 0 n57 DC 0.37927 AC 1
+X57 n57 0 SF_LPS3015_102MR
+I58 0 n58 DC 0.40424 AC 1
+X58 n58 0 SF_LPS3015_102MR
+I59 0 n59 DC 0.43086 AC 1
+X59 n59 0 SF_LPS3015_102MR
+I60 0 n60 DC 0.45923 AC 1
+X60 n60 0 SF_LPS3015_102MR
+I61 0 n61 DC 0.48946 AC 1
+X61 n61 0 SF_LPS3015_102MR
+I62 0 n62 DC 0.52169 AC 1
+X62 n62 0 SF_LPS3015_102MR
+I63 0 n63 DC 0.55605 AC 1
+X63 n63 0 SF_LPS3015_102MR
+I64 0 n64 DC 0.59266 AC 1
+X64 n64 0 SF_LPS3015_102MR
+I65 0 n65 DC 0.63168 AC 1
+X65 n65 0 SF_LPS3015_102MR
+I66 0 n66 DC 0.67328 AC 1
+X66 n66 0 SF_LPS3015_102MR
+I67 0 n67 DC 0.71761 AC 1
+X67 n67 0 SF_LPS3015_102MR
+I68 0 n68 DC 0.76486 AC 1
+X68 n68 0 SF_LPS3015_102MR
+I69 0 n69 DC 0.81522 AC 1
+X69 n69 0 SF_LPS3015_102MR
+I70 0 n70 DC 0.86890 AC 1
+X70 n70 0 SF_LPS3015_102MR
+I71 0 n71 DC 0.92612 AC 1
+X71 n71 0 SF_LPS3015_102MR
+I72 0 n72 DC 0.98710 AC 1
+X72 n72 0 SF_LPS3015_102MR
+I73 0 n73 DC 1.0558 AC 1
+X73 n73 0 SF_LPS3015_102MR
+I74 0 n74 DC 1.1252 AC 1
+X74 n74 0 SF_LPS3015_102MR
+I75 0 n75 DC 1.1949 AC 1
+X75 n75 0 SF_LPS3015_102MR
+I76 0 n76 DC 1.2647 AC 1
+X76 n76 0 SF_LPS3015_102MR
+I77 0 n77 DC 1.3340 AC 1
+X77 n77 0 SF_LPS3015_102MR
+I78 0 n78 DC 1.4026 AC 1
+X78 n78 0 SF_LPS3015_102MR
+I79 0 n79 DC 1.4702 AC 1
+X79 n79 0 SF_LPS3015_102MR
+I80 0 n80 DC 1.5364 AC 1
+X80 n80 0 SF_LPS3015_102MR
+I81 0 n81 DC 1.6010 AC 1
+X81 n81 0 SF_LPS3015_102MR
+I82 0 n82 DC 1.6636 AC 1
+X82 n82 0 SF_LPS3015_102MR
+I83 0 n83 DC 1.7240 AC 1
+X83 n83 0 SF_LPS3015_102MR
+I84 0 n84 DC 1.7821 AC 1
+X84 n84 0 SF_LPS3015_102MR
+I85 0 n85 DC 1.8376 AC 1
+X85 n85 0 SF_LPS3015_102MR
+I86 0 n86 DC 1.8904 AC 1
+X86 n86 0 SF_LPS3015_102MR
+I87 0 n87 DC 1.9403 AC 1
+X87 n87 0 SF_LPS3015_102MR
+I88 0 n88 DC 1.9872 AC 1
+X88 n88 0 SF_LPS3015_102MR
+I89 0 n89 DC 2.0312 AC 1
+X89 n89 0 SF_LPS3015_102MR
+I90 0 n90 DC 2.0721 AC 1
+X90 n90 0 SF_LPS3015_102MR
+I91 0 n91 DC 2.1100 AC 1
+X91 n91 0 SF_LPS3015_102MR
+I92 0 n92 DC 2.1449 AC 1
+X92 n92 0 SF_LPS3015_102MR
+I93 0 n93 DC 2.1769 AC 1
+X93 n93 0 SF_LPS3015_102MR
+I94 0 n94 DC 2.2061 AC 1
+X94 n94 0 SF_LPS3015_102MR
+I95 0 n95 DC 2.2325 AC 1
+X95 n95 0 SF_LPS3015_102MR
+I96 0 n96 DC 2.2564 AC 1
+X96 n96 0 SF_LPS3015_102MR
+I97 0 n97 DC 2.2778 AC 1
+X97 n97 0 SF_LPS3015_102MR
+I98 0 n98 DC 2.2970 AC 1
+X98 n98 0 SF_LPS3015_102MR
+I99 0 n99 DC 2.3141 AC 1
+X99 n99 0 SF_LPS3015_102MR
+I100 0 n100 DC 2.3293 AC 1
+X100 n100 0 SF_LPS3015_102MR
+I101 0 n101 DC 2.3429 AC 1
+X101 n101 0 SF_LPS3015_102MR
+I102 0 n102 DC 2.3551 AC 1
+X102 n102 0 SF_LPS3015_102MR
+I103 0 n103 DC 2.3660 AC 1
+X103 n103 0 SF_LPS3015_102MR
+I104 0 n104 DC 2.3760 AC 1
+X104 n104 0 SF_LPS3015_102MR
+I105 0 n105 DC 2.3853 AC 1
+X105 n105 0 SF_LPS3015_102MR
+I106 0 n106 DC 2.3940 AC 1
+X106 n106 0 SF_LPS3015_102MR
+I107 0 n107 DC 2.4026 AC 1
+X107 n107 0 SF_LPS3015_102MR
+I108 0 n108 DC 2.4112 AC 1
+X108 n108 0 SF_LPS3015_102MR
+I109 0 n109 DC 2.4201 AC 1
+X109 n109 0 SF_LPS3015_102MR
+I110 0 n110 DC 2.4295 AC 1
+X110 n110 0 SF_LPS3015_102MR
+I111 0 n111 DC 2.4398 AC 1
+X111 n111 0 SF_LPS3015_102MR
+I112 0 n112 DC 2.4511 AC 1
+X112 n112 0 SF_LPS3015_102MR
+.control
+ac lin 1 100k 100k
+let y0 = imag(v(n0))/(2*pi*100k)
+let y1 = imag(v(n1))/(2*pi*100k)
+let y2 = imag(v(n2))/(2*pi*100k)
+let y3 = imag(v(n3))/(2*pi*100k)
+let y4 = imag(v(n4))/(2*pi*100k)
+let y5 = imag(v(n5))/(2*pi*100k)
+let y6 = imag(v(n6))/(2*pi*100k)
+let y7 = imag(v(n7))/(2*pi*100k)
+let y8 = imag(v(n8))/(2*pi*100k)
+let y9 = imag(v(n9))/(2*pi*100k)
+let y10 = imag(v(n10))/(2*pi*100k)
+let y11 = imag(v(n11))/(2*pi*100k)
+let y12 = imag(v(n12))/(2*pi*100k)
+let y13 = imag(v(n13))/(2*pi*100k)
+let y14 = imag(v(n14))/(2*pi*100k)
+let y15 = imag(v(n15))/(2*pi*100k)
+let y16 = imag(v(n16))/(2*pi*100k)
+let y17 = imag(v(n17))/(2*pi*100k)
+let y18 = imag(v(n18))/(2*pi*100k)
+let y19 = imag(v(n19))/(2*pi*100k)
+let y20 = imag(v(n20))/(2*pi*100k)
+let y21 = imag(v(n21))/(2*pi*100k)
+let y22 = imag(v(n22))/(2*pi*100k)
+let y23 = imag(v(n23))/(2*pi*100k)
+let y24 = imag(v(n24))/(2*pi*100k)
+let y25 = imag(v(n25))/(2*pi*100k)
+let y26 = imag(v(n26))/(2*pi*100k)
+let y27 = imag(v(n27))/(2*pi*100k)
+let y28 = imag(v(n28))/(2*pi*100k)
+let y29 = imag(v(n29))/(2*pi*100k)
+let y30 = imag(v(n30))/(2*pi*100k)
+let y31 = imag(v(n31))/(2*pi*100k)
+let y32 = imag(v(n32))/(2*pi*100k)
+let y33 = imag(v(n33))/(2*pi*100k)
+let y34 = imag(v(n34))/(2*pi*100k)
+let y35 = imag(v(n35))/(2*pi*100k)
+let y36 = imag(v(n36))/(2*pi*100k)
+let y37 = imag(v(n37))/(2*pi*100k)
+let y38 = imag(v(n38))/(2*pi*100k)
+let y39 = imag(v(n39))/(2*pi*100k)
+let y40 = imag(v(n40))/(2*pi*100k)
+let y41 = imag(v(n41))/(2*pi*100k)
+let y42 = imag(v(n42))/(2*pi*100k)
+let y43 = imag(v(n43))/(2*pi*100k)
+let y44 = imag(v(n44))/(2*pi*100k)
+let y45 = imag(v(n45))/(2*pi*100k)
+let y46 = imag(v(n46))/(2*pi*100k)
+let y47 = imag(v(n47))/(2*pi*100k)
+let y48 = imag(v(n48))/(2*pi*100k)
+let y49 = imag(v(n49))/(2*pi*100k)
+let y50 = imag(v(n50))/(2*pi*100k)
+let y51 = imag(v(n51))/(2*pi*100k)
+let y52 = imag(v(n52))/(2*pi*100k)
+let y53 = imag(v(n53))/(2*pi*100k)
+let y54 = imag(v(n54))/(2*pi*100k)
+let y55 = imag(v(n55))/(2*pi*100k)
+let y56 = imag(v(n56))/(2*pi*100k)
+let y57 = imag(v(n57))/(2*pi*100k)
+let y58 = imag(v(n58))/(2*pi*100k)
+let y59 = imag(v(n59))/(2*pi*100k)
+let y60 = imag(v(n60))/(2*pi*100k)
+let y61 = imag(v(n61))/(2*pi*100k)
+let y62 = imag(v(n62))/(2*pi*100k)
+let y63 = imag(v(n63))/(2*pi*100k)
+let y64 = imag(v(n64))/(2*pi*100k)
+let y65 = imag(v(n65))/(2*pi*100k)
+let y66 = imag(v(n66))/(2*pi*100k)
+let y67 = imag(v(n67))/(2*pi*100k)
+let y68 = imag(v(n68))/(2*pi*100k)
+let y69 = imag(v(n69))/(2*pi*100k)
+let y70 = imag(v(n70))/(2*pi*100k)
+let y71 = imag(v(n71))/(2*pi*100k)
+let y72 = imag(v(n72))/(2*pi*100k)
+let y73 = imag(v(n73))/(2*pi*100k)
+let y74 = imag(v(n74))/(2*pi*100k)
+let y75 = imag(v(n75))/(2*pi*100k)
+let y76 = imag(v(n76))/(2*pi*100k)
+let y77 = imag(v(n77))/(2*pi*100k)
+let y78 = imag(v(n78))/(2*pi*100k)
+let y79 = imag(v(n79))/(2*pi*100k)
+let y80 = imag(v(n80))/(2*pi*100k)
+let y81 = imag(v(n81))/(2*pi*100k)
+let y82 = imag(v(n82))/(2*pi*100k)
+let y83 = imag(v(n83))/(2*pi*100k)
+let y84 = imag(v(n84))/(2*pi*100k)
+let y85 = imag(v(n85))/(2*pi*100k)
+let y86 = imag(v(n86))/(2*pi*100k)
+let y87 = imag(v(n87))/(2*pi*100k)
+let y88 = imag(v(n88))/(2*pi*100k)
+let y89 = imag(v(n89))/(2*pi*100k)
+let y90 = imag(v(n90))/(2*pi*100k)
+let y91 = imag(v(n91))/(2*pi*100k)
+let y92 = imag(v(n92))/(2*pi*100k)
+let y93 = imag(v(n93))/(2*pi*100k)
+let y94 = imag(v(n94))/(2*pi*100k)
+let y95 = imag(v(n95))/(2*pi*100k)
+let y96 = imag(v(n96))/(2*pi*100k)
+let y97 = imag(v(n97))/(2*pi*100k)
+let y98 = imag(v(n98))/(2*pi*100k)
+let y99 = imag(v(n99))/(2*pi*100k)
+let y100 = imag(v(n100))/(2*pi*100k)
+let y101 = imag(v(n101))/(2*pi*100k)
+let y102 = imag(v(n102))/(2*pi*100k)
+let y103 = imag(v(n103))/(2*pi*100k)
+let y104 = imag(v(n104))/(2*pi*100k)
+let y105 = imag(v(n105))/(2*pi*100k)
+let y106 = imag(v(n106))/(2*pi*100k)
+let y107 = imag(v(n107))/(2*pi*100k)
+let y108 = imag(v(n108))/(2*pi*100k)
+let y109 = imag(v(n109))/(2*pi*100k)
+let y110 = imag(v(n110))/(2*pi*100k)
+let y111 = imag(v(n111))/(2*pi*100k)
+let y112 = imag(v(n112))/(2*pi*100k)
+print y0 y1 y2 y3 y4 y5 y6 y7 y8 y9 y10 y11 y12 y13 y14 y15 y16 y17 y18 y19
+print y20 y21 y22 y23 y24 y25 y26 y27 y28 y29 y30 y31 y32 y33 y34 y35 y36 y37 y38 y39
+print y40 y41 y42 y43 y44 y45 y46 y47 y48 y49 y50 y51 y52 y53 y54 y55 y56 y57 y58 y59
+print y60 y61 y62 y63 y64 y65 y66 y67 y68 y69 y70 y71 y72 y73 y74 y75 y76 y77 y78 y79
+print y80 y81 y82 y83 y84 y85 y86 y87 y88 y89 y90 y91 y92 y93 y94 y95 y96 y97 y98 y99
+print y100 y101 y102 y103 y104 y105 y106 y107 y108 y109 y110 y111 y112
+.endc
+.end

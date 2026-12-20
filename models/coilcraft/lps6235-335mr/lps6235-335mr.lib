@@ -1,0 +1,105 @@
+* Spicefit model SF_LPS6235_335MR, version 1, fitted 2026-12-19
+* Part: Coilcraft LPS6235-335MR (power inductor, L vs DC current)
+* Datasheet: Coilcraft LPS6235, Document 587-2 (lps6235.pdf, coilcraft.com)
+* Datasheet link: https://www.coilcraft.com/getmedia/6d1d784f-2f6f-4f07-8e50-5f62900ff819/lps6235.pdf
+* Model page: https://grain64.com/spicefit/models/coilcraft/lps6235-335mr
+* Fitted to the datasheet's typical L-vs-current curve. Typical case, not worst case or corners; not a measurement of the part.
+* Validity: Valid from 0 to 0.107 A, the end of the drawn curve, tested by interpolation between drawn points. The drawn curve starts at 0.01 A, the left edge of the datasheet's log axis, where it is flat; 45 points cover 0.01 to 0.0872 A (the 10 % drop). No claim past 0.107 A.
+* Not modelled: core loss and frequency dependence. L is the small-signal value at the DC current through the part, measured at 100 kHz.
+* Max error vs our digitised points (|model - point| / point): fitted 3.39 %, held-out 5.11 %.
+* error fit 3.39
+* error holdout 5.11
+* Digitised points: read by Spicefit from the vector paths of the datasheet figure, not copied from any maker table.
+* Roles: "fit" points were used in the fit; "holdout" points were not.
+* point <role> <current A> <L henry>
+* point fit 0.010014 0.0032514
+* point holdout 0.010673 0.0032455
+* point fit 0.011375 0.0032397
+* point holdout 0.012124 0.0032338
+* point fit 0.012921 0.0032279
+* point holdout 0.013772 0.0032221
+* point fit 0.014678 0.0032163
+* point holdout 0.015644 0.0032105
+* point fit 0.016673 0.0032046
+* point holdout 0.017770 0.0031988
+* point fit 0.018939 0.0031931
+* point holdout 0.020186 0.0031873
+* point fit 0.021514 0.0031815
+* point holdout 0.022929 0.0031757
+* point fit 0.024438 0.0031700
+* point holdout 0.026046 0.0031643
+* point fit 0.027760 0.0031585
+* point holdout 0.029587 0.0031528
+* point fit 0.031534 0.0031471
+* point holdout 0.033608 0.0031414
+* point fit 0.035820 0.0031357
+* point holdout 0.038177 0.0031301
+* point fit 0.040689 0.0031244
+* point holdout 0.043366 0.0031187
+* point fit 0.046220 0.0031131
+* point holdout 0.049261 0.0031074
+* point fit 0.052502 0.0031018
+* point holdout 0.055957 0.0030962
+* point fit 0.059639 0.0030906
+* point holdout 0.063563 0.0030850
+* point fit 0.067746 0.0030794
+* point holdout 0.072204 0.0030738
+* point fit 0.073404 0.0030716
+* point holdout 0.074600 0.0030678
+* point fit 0.075792 0.0030624
+* point holdout 0.076977 0.0030553
+* point fit 0.078156 0.0030464
+* point holdout 0.079326 0.0030359
+* point fit 0.080488 0.0030235
+* point holdout 0.081640 0.0030093
+* point fit 0.082780 0.0029933
+* point holdout 0.083909 0.0029754
+* point fit 0.085024 0.0029557
+* point holdout 0.086126 0.0029341
+* point fit 0.087212 0.0029106
+* point holdout 0.088283 0.0028851
+* point fit 0.089335 0.0028579
+* point holdout 0.090370 0.0028287
+* point fit 0.091385 0.0027977
+* point holdout 0.092380 0.0027648
+* point fit 0.093353 0.0027301
+* point holdout 0.094304 0.0026937
+* point fit 0.095232 0.0026555
+* point holdout 0.096134 0.0026156
+* point fit 0.097012 0.0025741
+* point holdout 0.097862 0.0025309
+* point fit 0.098686 0.0024863
+* point holdout 0.099480 0.0024401
+* point fit 0.10025 0.0023926
+* point holdout 0.10098 0.0023438
+* point fit 0.10168 0.0022937
+* point holdout 0.10236 0.0022425
+* point fit 0.10300 0.0021902
+* point holdout 0.10360 0.0021370
+* point fit 0.10417 0.0020829
+* point holdout 0.10471 0.0020280
+* point fit 0.10521 0.0019724
+* point holdout 0.10567 0.0019162
+* point fit 0.10609 0.0018596
+* point holdout 0.10648 0.0018027
+* point fit 0.10683 0.0017454
+* point holdout 0.10714 0.0016881
+*
+* Family: power inductor, saturation
+* Typical-case model from published curves; not a worst-case or corner model.
+* Parameter T: part temperature in degC (default 25). T scales the copper DCR only (+0.393 %/degC from 25 degC). It does not change L or saturation: the datasheet curve is at 25 degC only.
+* DCR: 9.5 ohm at 25 degC (the datasheet max, it gives no typ).
+* Note: q at the fit bound 30; not a converged value.
+* Syntax: ngspice and LTspice.
+.subckt SF_LPS6235_335MR 1 2 params: T=25
+.param SFdT={T-25}
+.param SFL0={0.003150431}
+.param SFIS={0.1565856}
+.param SFK=10.40018 SFQ=30.00000
+.param SFR={9.500000*(1+0.00393*SFdT)}
+Vsf 1 sfm 0
+F1 0 sfy Vsf 1
+Lsf sfy 0 1
+Bl sfm sfr V=SFL0*pwr(1+pwr(abs(I(Vsf))/SFIS,SFK),-SFQ)*V(sfy)
+Rdcr sfr 2 {SFR}
+.ends SF_LPS6235_335MR
