@@ -41,6 +41,23 @@ Needs `ngspice` on the path (run with ngspice 47 here, and with the Ubuntu packa
 
 To use one model: `.include coilcraft/lps3015-102mr/lps3015-102mr.lib` (path under `models/`), then `X1 in out SF_LPS3015_102MR`.
 
+## Use from an agent
+
+Every model in this repository is also served read-only, so an AI assistant or a script can look one up without opening a page.
+
+**MCP** (streamable HTTP, no key): `https://spicefit.grain64.com/mcp`
+
+    claude mcp add --transport http spicefit https://spicefit.grain64.com/mcp
+
+Tools: `search_models`, `get_model`, `get_netlist`.
+
+**REST**
+
+    curl 'https://spicefit.grain64.com/api/v1/models?q=XAL4030&family=inductor'
+    curl 'https://spicefit.grain64.com/api/v1/models/coilcraft/xal4030-472me/lib' -o xal4030-472me.lib
+
+100 calls a day per address without a key, 1,000 a day per account with a key. Each answer carries the model's largest error against the datasheet points it was fitted to; the `.lib` header states the same figures. A part that is not in the library returns a link to fit it from its datasheet chart. Docs: https://grain64.com/spicefit/docs/agents
+
 ## Licence and sources
 
 The model files and scripts are MIT licensed (see `LICENSE`). They are derived from published datasheet curves; they are not the maker's models and are not endorsed by the maker. Check the part before you rely on it. Trademarks belong to their owners.

@@ -5,7 +5,7 @@
 * Model page: https://grain64.com/spicefit/models/coilcraft/lps3015-102mr
 * Fitted to the datasheet's typical L-vs-current curve. Typical case, not worst case or corners; not a measurement of the part.
 * Validity: Valid from 0 to 2.45 A, the end of the drawn curve, tested by interpolation between drawn points. The drawn curve starts at 0.01 A, the left edge of the datasheet's log axis, where it is flat; 92 points cover 0.01 to 2.11 A (the 10 % drop). No claim past 2.45 A.
-* Not modelled: core loss and frequency dependence. L is the small-signal value at the DC current through the part, measured at 100 kHz.
+* Not modelled: core loss and frequency dependence. L is the small-signal value at the DC current through the part.
 * Max error vs our digitised points (|model - point| / point): fitted 4.61 %, held-out 4.62 %.
 * error fit 4.61
 * error holdout 4.62
